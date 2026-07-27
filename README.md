@@ -68,3 +68,8 @@ The smart-braking behavior lives entirely in the `p` (forward) handler: the car 
 - Make the 25 cm brake threshold configurable over serial instead of hardcoded
 - Add a rear ultrasonic sensor for reverse auto-braking too
 - Replace the fixed servo self-test sweep with continuous sensor panning while driving, for wider obstacle coverage
+
+## Author
+
+Hashibuzzaman Bhuiyan
+
